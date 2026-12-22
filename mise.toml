@@ -1,0 +1,6 @@
+[tools]
+dotnet = "6.0.428"
+
+[tasks.build]
+description = "Restore and build EXIFReduction"
+run = "dotnet build"
